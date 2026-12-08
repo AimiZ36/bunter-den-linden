@@ -1,0 +1,11 @@
+name: bunter
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pyproj
+  - jupyterlab
+  - pyarrow
+  - requests
+  - pandas
+prefix: /opt/miniconda3/envs/bunter
