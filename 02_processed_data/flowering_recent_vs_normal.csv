@@ -1,0 +1,70 @@
+plant,Referenzjahr,days_vs_normal,n_obs
+apple,2024,-20.0,5.0
+apple,2025,-12.0,7.0
+apple,2026,-4.0,3.0
+black alder,2024,-13.5,2.0
+black alder,2025,-12.0,2.0
+black alder,2026,0.5,2.0
+black locust,2024,-20.0,3.0
+black locust,2025,-13.0,5.0
+black locust,2026,-2.5,2.0
+blackthorn,2024,-33.0,1.0
+blackthorn,2025,-5.0,4.0
+blackthorn,2026,-5.0,2.0
+coltsfoot,2024,,
+coltsfoot,2025,11.0,1.0
+coltsfoot,2026,,
+cornelian cherry,2024,-23.0,3.0
+cornelian cherry,2025,1.0,2.0
+cornelian cherry,2026,-5.5,2.0
+dandelion,2024,-10.5,4.0
+dandelion,2025,-8.0,5.0
+dandelion,2026,-7.0,2.0
+dog rose,2024,-11.0,1.0
+dog rose,2025,-10.5,2.0
+dog rose,2026,-18.0,2.0
+goat willow,2024,-23.0,2.0
+goat willow,2025,-6.0,1.0
+goat willow,2026,-14.0,1.0
+gooseberry,2024,-6.0,3.0
+gooseberry,2025,0.5,4.0
+gooseberry,2026,-1.0,3.0
+hawthorn,2024,-17.5,2.0
+hawthorn,2025,-10.5,2.0
+hawthorn,2026,-4.0,2.0
+hazel,2024,-13.0,4.0
+hazel,2025,-8.5,4.0
+hazel,2026,10.0,3.0
+heather,2024,5.0,1.0
+heather,2025,5.0,1.0
+heather,2026,,
+horse chestnut,2024,-15.0,4.0
+horse chestnut,2025,-10.5,4.0
+horse chestnut,2026,-3.0,2.0
+large-leaved linden,2024,-13.0,3.0
+large-leaved linden,2025,-10.0,5.0
+large-leaved linden,2026,-7.0,1.0
+norway maple,2024,-12.0,3.0
+norway maple,2025,-6.0,5.0
+norway maple,2026,-7.0,3.0
+pear,2024,-14.0,3.0
+pear,2025,-9.0,3.0
+pear,2026,-9.5,2.0
+red currant,2024,-6.0,3.0
+red currant,2025,0.0,4.0
+red currant,2026,0.0,3.0
+rowan,2024,-15.5,2.0
+rowan,2025,-14.5,2.0
+rowan,2026,-5.0,1.0
+snowdrop,2024,-14.0,4.0
+snowdrop,2025,-15.0,3.0
+snowdrop,2026,-1.0,3.0
+sour cherry,2024,-18.0,1.0
+sour cherry,2025,-9.0,3.0
+sour cherry,2026,-9.5,2.0
+sweet cherry,2024,-16.5,2.0
+sweet cherry,2025,-8.5,4.0
+sweet cherry,2026,-6.0,2.0
+wood anemone,2024,-13.0,3.0
+wood anemone,2025,-1.0,4.0
+wood anemone,2026,-10.5,2.0

@@ -1,0 +1,24 @@
+plant,start_day,median_day,end_day,start_date,median_date,end_date,n_obs,genus,group
+black alder,49,59,71,18 Feb,28 Feb,12 Mar,70,Alnus,tree
+black locust,138,144,148,18 May,24 May,28 May,99,Robinia,tree
+blackthorn,90,98,103,31 Mar,08 Apr,13 Apr,68,Prunus,tree
+coltsfoot,66,76,86,07 Mar,17 Mar,27 Mar,58,Tussilago,flower
+cornelian cherry,61,71,81,02 Mar,12 Mar,22 Mar,81,Cornus,tree
+dandelion,97,103,109,07 Apr,13 Apr,19 Apr,111,Taraxacum,flower
+dog rose,139,147,152,19 May,27 May,01 Jun,101,Rosa,shrub
+goat willow,72,80,89,13 Mar,21 Mar,30 Mar,94,Salix,tree
+gooseberry,94,101,106,04 Apr,11 Apr,16 Apr,75,Ribes,shrub
+hawthorn,122,127,132,02 May,07 May,12 May,84,Crataegus,tree
+hazel,32,47,62,01 Feb,16 Feb,03 Mar,102,Corylus,tree
+heather,216,223,230,04 Aug,11 Aug,18 Aug,59,Calluna,flower
+horse chestnut,117,121,126,27 Apr,01 May,06 May,109,Aesculus,tree
+large-leaved linden,156,163,170,05 Jun,12 Jun,19 Jun,99,Tilia,tree
+norway maple,94,99,105,04 Apr,09 Apr,15 Apr,98,Acer,tree
+pear,108,110,113,18 Apr,20 Apr,23 Apr,11,Pyrus,fruit tree
+red currant,100,104,110,10 Apr,14 Apr,20 Apr,89,Ribes,shrub
+rowan,122,127,132,02 May,07 May,12 May,97,Sorbus,tree
+snowdrop,45,57,63,14 Feb,26 Feb,04 Mar,104,Galanthus,flower
+sour cherry,106,112,115,16 Apr,22 Apr,25 Apr,66,Prunus,fruit tree
+sweet cherry,106,110,112,16 Apr,20 Apr,22 Apr,18,Prunus,fruit tree
+wood anemone,79,89,96,20 Mar,30 Mar,06 Apr,71,Anemone,flower
+apple,112,117,120,22 Apr,27 Apr,30 Apr,148,Malus,fruit tree
