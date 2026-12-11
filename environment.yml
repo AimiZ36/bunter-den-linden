@@ -8,4 +8,5 @@ dependencies:
   - pyarrow
   - requests
   - pandas
+  - streamlit
 prefix: /opt/miniconda3/envs/bunter
