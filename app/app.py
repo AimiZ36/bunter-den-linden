@@ -3,6 +3,8 @@ import pandas as pd
 import numpy as np
 from pyproj import Transformer
 from datetime import date
+import folium
+from streamlit_folium import st_folium
 
 st.title("Bunter den Linden")
 st.write("What's flowering around your hives in Berlin")
@@ -20,10 +22,26 @@ st.write(len(trees), "bee trees loaded")
 #setting radius
 st.header("Forage around your hives")
 
-col1, col2 = st.columns(2)
-lat = col1.number_input("Latitude", value=52.5200, format="%.4f")
-lon = col2.number_input("Longitude", value=13.4050, format="%.4f")
 radius = st.slider("Radius (metres)", min_value=500, max_value=5000, value=1500, step=250)
+
+if "point" not in st.session_state:
+    st.session_state.point = (52.5200, 13.4050)
+
+st.write("Click on the map to choose a spot near your hives (rough location is enough).")
+
+pick_map = folium.Map(location=st.session_state.point, zoom_start=13)
+folium.Marker(st.session_state.point, tooltip="Your spot").add_to(pick_map)
+folium.Circle(st.session_state.point, radius=radius, fill=True, fill_opacity=0.1).add_to(pick_map)
+
+clicked = st_folium(pick_map, height=400, key="picker")
+
+if clicked and clicked.get("last_clicked"):
+    new_point = (clicked["last_clicked"]["lat"], clicked["last_clicked"]["lng"])
+    if new_point != st.session_state.point:
+        st.session_state.point = new_point
+        st.rerun()
+
+lat, lon = st.session_state.point
 
 to_metres = Transformer.from_crs("EPSG:4326", "EPSG:25833", always_xy=True)
 px, py = to_metres.transform(lon, lat)

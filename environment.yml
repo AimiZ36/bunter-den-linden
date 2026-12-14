@@ -9,4 +9,6 @@ dependencies:
   - requests
   - pandas
   - streamlit
+  - folium
+  - streamlit-folium
 prefix: /opt/miniconda3/envs/bunter
