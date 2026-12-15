@@ -56,7 +56,7 @@ map_points = nearby[["lat", "lon"]].copy()
 map_points["size"] = 5
 map_points["color"] = "#4d5d53"
 
-hive = pd.DataFrame({"lat": [lat], "lon": [lon], "size": [20], "color": ["#ffd400"]})
+hive = pd.DataFrame({"lat": [lat], "lon": [lon], "size": [20], "color": ["#df9f37"]})
 
 st.map(pd.concat([map_points, hive]), latitude="lat", longitude="lon",
        size="size", color="color")
